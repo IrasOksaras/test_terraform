@@ -6,3 +6,8 @@ terraform {
     }
   }
 }
+
+provider "harvester" {
+  kubeconfig = "./local.yaml"
+  kubecontext = "local"
+}
